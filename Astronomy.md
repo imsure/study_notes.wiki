@@ -4,7 +4,7 @@ In Antares logical data model, the attribute _CA-GMinusR_ (which is defined as C
 
 For information, please refer to [SDSS - Colors of Objects](http://skyserver.sdss.org/dr1/en/proj/basic/scavenger/colors.asp).
 
-## Resources
+## Quick Links
 
 * [SDSS](http://skyserver.sdss.org/dr12/en/sdss/sdsshome.aspx)
 * [WCS](http://tdc-www.harvard.edu/wcstools/wcsprogss.html)
