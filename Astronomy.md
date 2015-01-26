@@ -4,6 +4,12 @@ In Antares logical data model, the attribute _CA-GMinusR_ (which is defined as C
 
 For information, please refer to [SDSS - Colors of Objects](http://skyserver.sdss.org/dr1/en/proj/basic/scavenger/colors.asp).
 
+## Light Curve
+
+In astronomy, a **light curve** is a graph of light intensity of a celestial object or region, as a function of time.
+
+Light curves from a supernova are used to determine what type of supernova it is. If the supernova's light curve has a sharp maxima and slopes down gradually, then it is a type I supernova. If the supernova's light curve has a less sharp maxima, slopes down quickly, and then levels off, it is a type II supernova. (source: [Wikipedia-Light curve](http://en.wikipedia.org/wiki/Light_curve#Astronomy))
+
 ## Quick Links
 
 * [SDSS](http://skyserver.sdss.org/dr12/en/sdss/sdsshome.aspx)
